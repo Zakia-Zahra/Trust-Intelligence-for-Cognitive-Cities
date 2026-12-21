@@ -1,0 +1,10 @@
+# Kaggle / ULB data are not redistributed (see README)
+ieee/
+*.csv.zip
+creditcard.csv
+train_transaction.csv
+train_identity.csv
+# Large intermediate files produced by the scripts
+*.pkl
+__pycache__/
+.spyproject/

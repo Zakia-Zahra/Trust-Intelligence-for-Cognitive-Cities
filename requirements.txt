@@ -1,0 +1,10 @@
+# Versions used for the re-run and the additional analyses of the revision (Sect. 5.1)
+python==3.13.9
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.7.2
+xgboost==3.1.3
+networkx
+matplotlib
+shap

@@ -1,0 +1,49 @@
+fold,model,n_rows,n_frauds,pr_auc_disjoint
+1,XGBoost (raw fields),70865,2478,0.4907285471195846
+1,XGBoost (all fields),70865,2478,0.4430126825981213
+1,Stacking (2 boosted models),70865,2478,0.4983908770553859
+1,"Two-model fusion, non-negative",70865,2478,0.4983908770553859
+1,"Six-source stacking, unconstrained",70865,2478,0.5010803220356255
+1,"TrustScore (six sources, non-negative)",70865,2478,0.5000127865832793
+1,Agents only (edge subset),70865,2478,0.4665845781471158
+1,"XGBoost (all fields), union tuned 5/6/7",70865,2478,0.4549535209326234
+1,"Stacking, union tuned 5/6/7",70865,2478,0.5010357190877491
+1,"TrustScore, union tuned 5/6/7",70865,2478,0.502560403289124
+1,Gated mixture of experts,70865,2478,0.4979774681805654
+1,Dynamic selection (kNN),70865,2478,0.44297248962068503
+2,XGBoost (raw fields),70864,2957,0.5993056542140656
+2,XGBoost (all fields),70864,2957,0.5530194107394635
+2,Stacking (2 boosted models),70864,2957,0.6033016199565239
+2,"Two-model fusion, non-negative",70864,2957,0.6033016199565239
+2,"Six-source stacking, unconstrained",70864,2957,0.5989456781801562
+2,"TrustScore (six sources, non-negative)",70864,2957,0.6012325509154585
+2,Agents only (edge subset),70864,2957,0.5594617603207263
+2,"XGBoost (all fields), union tuned 5/6/7",70864,2957,0.5651352243941677
+2,"Stacking, union tuned 5/6/7",70864,2957,0.6093795353318296
+2,"TrustScore, union tuned 5/6/7",70864,2957,0.6066068290202794
+2,Gated mixture of experts,70864,2957,0.5983264229763251
+2,Dynamic selection (kNN),70864,2957,0.5711710018506377
+3,XGBoost (raw fields),59054,2091,0.5418984323471323
+3,XGBoost (all fields),59054,2091,0.5116182035047177
+3,Stacking (2 boosted models),59054,2091,0.5618322120803159
+3,"Two-model fusion, non-negative",59054,2091,0.5618322120803159
+3,"Six-source stacking, unconstrained",59054,2091,0.5653181164652202
+3,"TrustScore (six sources, non-negative)",59054,2091,0.5645306097052896
+3,Agents only (edge subset),59054,2091,0.5301956445761803
+3,"XGBoost (all fields), union tuned 5/6/7",59054,2091,0.5053652778326544
+3,"Stacking, union tuned 5/6/7",59054,2091,0.5605301133777367
+3,"TrustScore, union tuned 5/6/7",59054,2091,0.5638227556775087
+3,Gated mixture of experts,59054,2091,0.5668051031479528
+3,Dynamic selection (kNN),59054,2091,0.5101132498220935
+4,XGBoost (raw fields),106298,3627,0.5314664075017881
+4,XGBoost (all fields),106298,3627,0.5013033587834578
+4,Stacking (2 boosted models),106298,3627,0.5478891184312212
+4,"Two-model fusion, non-negative",106298,3627,0.5478891184312212
+4,"Six-source stacking, unconstrained",106298,3627,0.543767533681142
+4,"TrustScore (six sources, non-negative)",106298,3627,0.5482841887887056
+4,Agents only (edge subset),106298,3627,0.49016584404403957
+4,"XGBoost (all fields), union tuned 5/6/7",106298,3627,0.508788770721127
+4,"Stacking, union tuned 5/6/7",106298,3627,0.5495756266567678
+4,"TrustScore, union tuned 5/6/7",106298,3627,0.5496411160093829
+4,Gated mixture of experts,106298,3627,0.5441851468954353
+4,Dynamic selection (kNN),106298,3627,0.5142736678024453
